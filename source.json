@@ -4,8 +4,13 @@
   "version": "v2.2.1",
   "commit_sha": "2bb30c438fe1e50617ff261ad6de159376970972",
   "url": "https://github.com/antoniovazquezblanco/setup-ghidra",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/antoniovazquezblanco/setup-ghidra/v2.2.1/sha256-17adeadab70be7561e52de53873b2ec198e27a77c8f5d2c138df2126cee4e980.tar.gz",
+    "sha256": "17adeadab70be7561e52de53873b2ec198e27a77c8f5d2c138df2126cee4e980",
+    "size_bytes": 334774
+  }
 }
